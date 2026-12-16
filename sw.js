@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sla-static-v1';
+const CACHE_NAME = 'sla-static-v2';
 
 const OFFLINE_URL = '/offline.html';
 
