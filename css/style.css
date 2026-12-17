@@ -351,7 +351,6 @@ body {
 
 .logo-icon {
     font-size: 2rem;
-    filter: drop-shadow(0 2px 8px rgba(42, 157, 143, 0.3));
 }
 
 .logo-icon img,
@@ -5224,8 +5223,8 @@ footer {
 .logo-zoom-img {
     width: 160px;
     height: 160px;
-    border-radius: 50%;
-    object-fit: cover;
+    border-radius: 10px;
+    object-fit: contain;
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
     margin-bottom: 16px;
     animation: logoZoomSpin 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.2);

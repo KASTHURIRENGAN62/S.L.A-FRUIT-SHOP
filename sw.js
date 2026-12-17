@@ -1,10 +1,11 @@
-const CACHE_NAME = 'sla-static-v3';
+const CACHE_NAME = 'sla-static-v4';
 
 const OFFLINE_URL = '/offline.html';
 
 const PRECACHE_URLS = [
   '/offline.html',
   '/manifest.webmanifest',
+  '/images/SLA-logo-v2.png',
   '/icons/icon-192.png',
   '/icons/icon-512.png',
   '/icons/icon-512-maskable.png'
