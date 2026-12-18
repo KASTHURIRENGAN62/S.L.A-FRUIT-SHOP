@@ -1494,7 +1494,7 @@ document.addEventListener('DOMContentLoaded', () => {
         owner: 'Shahjahan',
         phones: '9715840263 / 9843018039',
         upiId: SHOP_UPI_ID,
-        logo: 'images/SLA-logo-v2.png',
+        logo: 'images/SLA-logo-v3.png',
         signature: 'images/supervisor-signature.png'
     };
 
@@ -2230,7 +2230,7 @@ document.addEventListener('DOMContentLoaded', () => {
             av.className = 'chat-msg-avatar';
             av.textContent = sender === 'bot' ? '' : '👤';
             if (sender === 'bot') {
-                av.innerHTML = '<img src="images/SLA-logo-v2.png" alt="S.L.A" style="width:100%;height:100%;border-radius:50%;object-fit:contain;">';
+                av.innerHTML = '<img src="images/SLA-logo-v3.png" alt="S.L.A" style="width:100%;height:100%;border-radius:50%;object-fit:contain;">';
             }
             const bubble = document.createElement('div');
             bubble.className = 'chat-msg-bubble';
@@ -2245,7 +2245,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const wrap = document.createElement('div');
             wrap.className = 'chat-msg bot';
             wrap.id = 'chat-typing';
-            wrap.innerHTML = '<div class="chat-msg-avatar"><img src="images/SLA-logo-v2.png" alt="S.L.A" style="width:100%;height:100%;border-radius:50%;object-fit:contain;"></div><div class="chat-msg-bubble"><p class="chat-typing-dots"><span>.</span><span>.</span><span>.</span></p></div>';
+            wrap.innerHTML = '<div class="chat-msg-avatar"><img src="images/SLA-logo-v3.png" alt="S.L.A" style="width:100%;height:100%;border-radius:50%;object-fit:contain;"></div><div class="chat-msg-bubble"><p class="chat-typing-dots"><span>.</span><span>.</span><span>.</span></p></div>';
             msgs.appendChild(wrap);
             msgs.scrollTop = msgs.scrollHeight;
         }
